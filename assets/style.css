@@ -1,0 +1,288 @@
+/* MaxUpload WP Styles */
+.wpMaxUpload WPbu-dropzone {
+    border: 2px dashed #28a745;
+    padding: 30px;
+    /* Increased padding for larger appearance */
+    text-align: center;
+    background: #f8f9fa;
+    border-radius: 12px;
+    /* Slightly larger border-radius */
+    transition: all 0.3s ease;
+    margin: 30px auto;
+    /* Centered with more margin */
+    max-width: 800px;
+    /* Increased for bigger dropzone */
+}
+
+.wpbu-dropzone:hover {
+    background: #e9ecef;
+    transform: scale(1.03);
+    /* Subtle scale effect */
+}
+
+.wpbu-dropzone.border-success {
+    border-color: #28a745;
+    background: #d4edda;
+}
+
+.wpbu-dropzone.border-danger {
+    border-color: #dc3545;
+    background: #f8d7da;
+}
+
+.wpbu-progress {
+    display: none;
+    margin-top: 15px;
+    /* Slightly increased */
+}
+
+.wpbu-progress.show {
+    display: block !important;
+}
+
+.wpbu-progress-bar {
+    transition: width 0.3s ease;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+}
+
+#wpbu-settings .card {
+    border-radius: 12px;
+    /* Larger border-radius */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    /* Stronger shadow for depth */
+    max-width: 960px;
+    /* Increased from default for bigger cards */
+    margin: 0 auto 30px;
+    /* Centered with more bottom margin */
+    padding: 30px;
+    /* Increased padding for spacious feel */
+    background: #ffffff;
+}
+
+#wpbu-settings .form-select,
+#wpbu-settings .form-control {
+    max-width: 400px;
+    /* Increased from 300px */
+    padding: 12px;
+    /* Larger input fields */
+    font-size: 18px;
+    /* Larger text */
+    border-radius: 6px;
+}
+
+#wpbu-settings .accordion-button {
+    background: #007bff;
+    color: white;
+    font-weight: 600;
+    /* Bolder for prominence */
+    font-size: 20px;
+    /* Larger font */
+    padding: 20px;
+    /* Increased padding */
+    border-radius: 12px 12px 0 0;
+    /* Match card border-radius */
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+#wpbu-settings .accordion-button.collapsed {
+    background: #f8f9fa;
+    color: #212529;
+}
+
+#wpbu-settings .accordion-body {
+    background: #fff;
+    border: 1px solid #dee2e6;
+    border-radius: 0 0 12px 12px;
+    padding: 20px;
+    /* Increased padding */
+    font-size: 18px;
+    /* Larger text */
+}
+
+.wpbu-accordion-button {
+    background: #f8f9fa;
+    color: #212529;
+    font-weight: 600;
+    font-size: 20px;
+    /* Larger font */
+    padding: 20px;
+    /* Increased padding */
+    border-radius: 12px 12px 0 0;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.wpbu-accordion-button:not(.collapsed) {
+    background: #007bff;
+    color: white;
+}
+
+.wpbu-accordion-content {
+    background: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 0 0 12px 12px;
+    padding: 20px;
+    /* Increased padding */
+    font-size: 18px;
+    /* Larger text */
+}
+
+.upload-php .max-upload-size,
+.upload-php .upload-notice,
+.upload-php .upload-instructions {
+    font-size: 18px;
+    /* Increased from 16px */
+    color: #333;
+    margin-bottom: 20px;
+    /* Increased spacing */
+}
+
+.upload-php .max-upload-size a,
+.upload-php .upload-notice a,
+.upload-php .upload-instructions a {
+    color: #007bff;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.upload-php .max-upload-size a:hover,
+.upload-php .upload-notice a:hover,
+.upload-php .upload-instructions a:hover {
+    text-decoration: underline;
+    color: #0056b3;
+}
+
+#wpbu-settings .shortcode-guide {
+    font-size: 18px;
+    /* Increased from 15px */
+}
+
+#wpbu-settings .shortcode-guide h5 {
+    color: #007bff;
+    font-size: 24px;
+    /* Larger heading */
+    margin-bottom: 20px;
+    /* Increased spacing */
+    font-weight: 700;
+    /* Bolder */
+}
+
+#wpbu-settings .shortcode-guide h6 {
+    color: #333;
+    font-size: 20px;
+    /* Larger subheading */
+    margin-top: 25px;
+    margin-bottom: 15px;
+}
+
+#wpbu-settings .shortcode-guide code {
+    background: #f8f9fa;
+    padding: 4px 8px;
+    /* Slightly larger */
+    border-radius: 6px;
+    font-size: 16px;
+    /* Larger text */
+}
+
+#wpbu-settings .shortcode-guide .list-group-item {
+    border-left: 4px solid #007bff;
+    /* Thicker border */
+    padding-left: 20px;
+    /* Increased padding */
+    margin-bottom: 10px;
+    font-size: 18px;
+    /* Larger text */
+}
+
+#wpbu-settings .shortcode-guide .alert-info {
+    background: #e7f3fe;
+    border: 1px solid #b8daff;
+    padding: 20px;
+    /* Increased padding */
+    font-size: 18px;
+    /* Larger text */
+    border-radius: 8px;
+}
+
+.alert-warning {
+    background: #fff3cd;
+    border: 1px solid #ffeeba;
+    color: #856404;
+    padding: 20px;
+    /* Increased padding */
+    font-size: 18px;
+    /* Larger text */
+    border-radius: 8px;
+}
+
+.alert-info {
+    background: #e7f3fe;
+    border: 1px solid #b8daff;
+    padding: 20px;
+    /* Increased padding */
+    font-size: 18px;
+    /* Larger text */
+    border-radius: 8px;
+}
+
+.btn-primary {
+    background: #007bff;
+    color: #ffffff;
+    padding: 12px 24px;
+    /* Larger button */
+    border-radius: 8px;
+    font-size: 18px;
+    /* Larger text */
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #0056b3;
+}
+
+form h2 {
+    background-color: #007bff;
+    color: white;
+    width: 300px;
+    height: 100px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    #wpbu-settings .card {
+        max-width: 100%;
+        /* Full width on mobile */
+        padding: 20px;
+    }
+
+    .wpbu-dropzone {
+        max-width: 100%;
+        padding: 20px;
+    }
+
+    #wpbu-settings .form-select,
+    #wpbu-settings .form-control {
+        max-width: 100%;
+    }
+
+    #wpbu-settings .shortcode-guide h5 {
+        font-size: 20px;
+    }
+
+    #wpbu-settings .shortcode-guide h6 {
+        font-size: 18px;
+    }
+
+    #wpbu-settings .shortcode-guide,
+    #wpbu-settings .shortcode-guide .list-group-item,
+    #wpbu-settings .shortcode-guide .alert-info,
+    .alert-info,
+    .alert-warning,
+    .wpbu-accordion-content {
+        font-size: 16px;
+    }
+
+    .wpbu-accordion-button {
+        font-size: 18px;
+        padding: 15px;
+    }
+}
